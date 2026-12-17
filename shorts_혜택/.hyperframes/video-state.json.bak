@@ -1,0 +1,912 @@
+{
+  "version": 1,
+  "historyId": "d32bd1ee-c491-4584-9b06-6c50d436c0e5",
+  "currentRevision": "50e73b52-372c-4484-b88c-22630053feb2",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8",
+      "content": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/7a/7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8"
+    },
+    "CLAUDE.md": {
+      "hash": "90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc",
+      "content": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/90/90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "47a1a9c10890ff2a57fd1475317e7af74f53594cb1ba6f3f3d41cd1c9e2af92e",
+      "content": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/47/47a1a9c10890ff2a57fd1475317e7af74f53594cb1ba6f3f3d41cd1c9e2af92e"
+    },
+    "meta.json": {
+      "hash": "2c60fa4457688e4384fb2cc3329d0018e583e88a835a7eb2140e574ab4aa61aa",
+      "content": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/2c/2c60fa4457688e4384fb2cc3329d0018e583e88a835a7eb2140e574ab4aa61aa"
+    },
+    "package.json": {
+      "hash": "c4ec8e7e0f0a9c5bd11248265e6ed868a524ba77978de1b51547b61a55c1ab80",
+      "content": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/c4/c4ec8e7e0f0a9c5bd11248265e6ed868a524ba77978de1b51547b61a55c1ab80"
+    },
+    "assets/nar.wav": {
+      "hash": "b3064f774033a39156b70c493b933f7c1e94b048035818e6c6eb6ab45547c3b5",
+      "content": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/b3/b3064f774033a39156b70c493b933f7c1e94b048035818e6c6eb6ab45547c3b5"
+    },
+    "render.log": {
+      "hash": "74341ab612952d80b92087dfe00eca6fdea535d2e5ea6810a7ebd7cb1c8b6fe4",
+      "content": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/74/74341ab612952d80b92087dfe00eca6fdea535d2e5ea6810a7ebd7cb1c8b6fe4"
+    }
+  },
+  "revisions": {
+    "1571b31b-c830-49ed-b4d4-3e431316511a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797495121600,
+      "endedAt": 1797495121600,
+      "files": {
+        "index.html": {
+          "before": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/c1/c1ce5853dd6728db9cfb91c710dbe8db24b43ef464667bae4594d324b93790e1",
+          "after": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/a5/a5394fb927acc6b4b13f45bcacf4b9eb11d5c7817e9a1804a9ae0e2fb2250515"
+        }
+      }
+    },
+    "e8de3d13-32e2-486a-a23e-bd87bc429468": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797495136497,
+      "endedAt": 1797495136498,
+      "files": {
+        "index.html": {
+          "before": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/a5/a5394fb927acc6b4b13f45bcacf4b9eb11d5c7817e9a1804a9ae0e2fb2250515",
+          "after": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/62/62285efaa53db8914460317ae29795264a09a60b864c7704c2b667e3c14d45c0"
+        }
+      }
+    },
+    "1b8b51df-9d6b-452a-b79d-81309ea0402c": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797495149974,
+      "endedAt": 1797495149975,
+      "files": {
+        "index.html": {
+          "before": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/62/62285efaa53db8914460317ae29795264a09a60b864c7704c2b667e3c14d45c0",
+          "after": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/e5/e543a5df3e4c1a0e41f7c83c5f6cd5f0f710da78a3bfbe1e7c0ff7aa6b8903e3"
+        }
+      }
+    },
+    "74252290-4fc5-4c1c-a5c8-c140e6812806": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797495159493,
+      "endedAt": 1797495159494,
+      "files": {
+        "index.html": {
+          "before": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/e5/e543a5df3e4c1a0e41f7c83c5f6cd5f0f710da78a3bfbe1e7c0ff7aa6b8903e3",
+          "after": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/31/31009d8ac79b9c6eb0927f6d3de760c84d37213bad33f9747e26039f773430ce"
+        }
+      }
+    },
+    "9ae63f9b-10d6-456b-a6ac-283df67eb922": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797495177092,
+      "endedAt": 1797495177093,
+      "files": {
+        "index.html": {
+          "before": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/31/31009d8ac79b9c6eb0927f6d3de760c84d37213bad33f9747e26039f773430ce",
+          "after": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/a9/a9b77a6dea21fa15e71c7835a183d98062c628da238b21adfbf4eca8b91e53b3"
+        }
+      }
+    },
+    "b82780fe-e561-47fb-bfe1-3a853ac62fd3": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797495378915,
+      "endedAt": 1797495378915,
+      "files": {
+        "index.html": {
+          "before": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/a9/a9b77a6dea21fa15e71c7835a183d98062c628da238b21adfbf4eca8b91e53b3",
+          "after": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/fb/fb8ea181f13c6c4fd87f1f2dd5e2f24eb347eb0b7376e9abd26a48bfde9b417c"
+        }
+      }
+    },
+    "47b7a625-25e6-4257-9274-140e222b43f8": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797495403028,
+      "endedAt": 1797495403029,
+      "files": {
+        "index.html": {
+          "before": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/fb/fb8ea181f13c6c4fd87f1f2dd5e2f24eb347eb0b7376e9abd26a48bfde9b417c",
+          "after": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/48/48cbd0bb4d9fead4120d28313272a5432470498b5e9e5fd77205f5129db2a1bd"
+        }
+      }
+    },
+    "ef0f6c50-36d0-4911-a130-d3128fbbbbd7": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797495503985,
+      "endedAt": 1797495503985,
+      "files": {
+        "index.html": {
+          "before": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/48/48cbd0bb4d9fead4120d28313272a5432470498b5e9e5fd77205f5129db2a1bd",
+          "after": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/9d/9d850016eadbb1c8338e2c596af6be99e64242c251c90cb54f1af4cd6bd8a087"
+        }
+      }
+    },
+    "56a44dd2-c60e-40a4-9d01-aca1bad61679": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797495517591,
+      "endedAt": 1797495517591,
+      "files": {
+        "index.html": {
+          "before": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/9d/9d850016eadbb1c8338e2c596af6be99e64242c251c90cb54f1af4cd6bd8a087",
+          "after": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/a8/a81dc13c9468bf97c9fd1ec9818ba30e0ab1eb5a7cf43ff3a6bd280585088168"
+        }
+      }
+    },
+    "342a8f8e-bf18-4f9a-bf1f-74493c2c8ac5": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797495537211,
+      "endedAt": 1797495537212,
+      "files": {
+        "index.html": {
+          "before": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/a8/a81dc13c9468bf97c9fd1ec9818ba30e0ab1eb5a7cf43ff3a6bd280585088168",
+          "after": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/5b/5b773be686e26b786b1f9282002fe9fb67f3d1dfa8bab769df30e44c3db38b65"
+        }
+      }
+    },
+    "50e73b52-372c-4484-b88c-22630053feb2": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797495619381,
+      "endedAt": 1797495619383,
+      "files": {
+        "index.html": {
+          "before": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/5b/5b773be686e26b786b1f9282002fe9fb67f3d1dfa8bab769df30e44c3db38b65",
+          "after": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/47/47a1a9c10890ff2a57fd1475317e7af74f53594cb1ba6f3f3d41cd1c9e2af92e"
+        },
+        "render.log": {
+          "before": null,
+          "after": "/Users/kim/.cache/hyperframes/history/d32bd1ee-c491-4584-9b06-6c50d436c0e5/blobs/74/74341ab612952d80b92087dfe00eca6fdea535d2e5ea6810a7ebd7cb1c8b6fe4"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "342a8f8e-bf18-4f9a-bf1f-74493c2c8ac5",
+      "id": "99b2f884-d51b-4489-b0e5-4de3c3cc339d"
+    },
+    "revisions": {
+      "1571b31b-c830-49ed-b4d4-3e431316511a": [
+        {
+          "id": "546735f8-2059-42aa-b021-11e7aad0c092",
+          "scope": "project",
+          "report": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/artifacts/checks/546735f8-2059-42aa-b021-11e7aad0c092.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797495124356,
+          "contentHash": "bf0f80fd1323b5a84476eb29a878faa362b5f3b9662ae11d68175d05f7e916dc",
+          "revision": "1571b31b-c830-49ed-b4d4-3e431316511a",
+          "inputFingerprint": "a53b51c58839c67bc877018857f29f2740724a107502f5f7da520d51eb119e2a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "e8de3d13-32e2-486a-a23e-bd87bc429468": [
+        {
+          "id": "bf068b75-7250-4914-8ee9-b38a6bfd348c",
+          "scope": "project",
+          "report": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/artifacts/checks/bf068b75-7250-4914-8ee9-b38a6bfd348c.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797495139221,
+          "contentHash": "0149a0fc498033f39f6c38bd830060610d498634d7b506ba07c88e632786b4f9",
+          "revision": "e8de3d13-32e2-486a-a23e-bd87bc429468",
+          "inputFingerprint": "0066b1b8a2caca5a5659546a71e5bf636258e6162ca08ae960cd68e8390e09a0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "1b8b51df-9d6b-452a-b79d-81309ea0402c": [
+        {
+          "id": "b3580c06-08f9-4840-ab4f-f1bbd7a7570e",
+          "scope": "project",
+          "report": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/artifacts/checks/b3580c06-08f9-4840-ab4f-f1bbd7a7570e.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797495152853,
+          "contentHash": "cb61412d30759dd7e1041c96ee1a334111ffb3d713d394bdd0abdc2d76da1cb0",
+          "revision": "1b8b51df-9d6b-452a-b79d-81309ea0402c",
+          "inputFingerprint": "8c9b5c2dcd0f8bb876e9044f5e21beafe52546cd620b78ca919b5a0740ac9461",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "74252290-4fc5-4c1c-a5c8-c140e6812806": [
+        {
+          "id": "fcf96f88-a478-4fa0-8d15-52320f5e7d85",
+          "scope": "project",
+          "report": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/artifacts/checks/fcf96f88-a478-4fa0-8d15-52320f5e7d85.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797495162501,
+          "contentHash": "99a30f8fa630051fb663ea3a4289ecc6c061ac92d7288e2a3bdbfdd14da47f72",
+          "revision": "74252290-4fc5-4c1c-a5c8-c140e6812806",
+          "inputFingerprint": "1ed636b2187ec2fa88ec7824e596693cb2a5cf11c033d71b78970828e2296ad4",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "id": "20d21cf1-1da4-4d69-b3b9-60c5b1d1657e",
+          "scope": "project",
+          "report": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/artifacts/checks/20d21cf1-1da4-4d69-b3b9-60c5b1d1657e.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797495171007,
+          "contentHash": "99a30f8fa630051fb663ea3a4289ecc6c061ac92d7288e2a3bdbfdd14da47f72",
+          "revision": "74252290-4fc5-4c1c-a5c8-c140e6812806",
+          "inputFingerprint": "1ed636b2187ec2fa88ec7824e596693cb2a5cf11c033d71b78970828e2296ad4",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "9ae63f9b-10d6-456b-a6ac-283df67eb922": [
+        {
+          "id": "45a1cf40-605b-4408-83eb-41ac0249ba79",
+          "scope": "project",
+          "report": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/artifacts/checks/45a1cf40-605b-4408-83eb-41ac0249ba79.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797495179798,
+          "contentHash": "daba93147065d713466126e667db41a388f06ab08a83a7d0c514b47fa23663c5",
+          "revision": "9ae63f9b-10d6-456b-a6ac-283df67eb922",
+          "inputFingerprint": "08a9306185ee063c177eed792cadaeb436181b9d5ec7f26462112d704d1b1a1a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "b82780fe-e561-47fb-bfe1-3a853ac62fd3": [
+        {
+          "id": "580a5cc1-3180-4b7c-b47e-aff4ba769195",
+          "scope": "project",
+          "report": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/artifacts/checks/580a5cc1-3180-4b7c-b47e-aff4ba769195.json",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797495382019,
+          "contentHash": "5b5d1219fd31e2bcd65238406af5bb974ffedb572e7bd0d9761e14792e320d5a",
+          "revision": "b82780fe-e561-47fb-bfe1-3a853ac62fd3",
+          "inputFingerprint": "1cc95430d3336e0c45692cf30ac1ab5a88bd6b58523f21ec3b7c040e63d711b6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "47b7a625-25e6-4257-9274-140e222b43f8": [
+        {
+          "id": "d57c6a95-3081-435b-9ad9-121165b50014",
+          "scope": "project",
+          "report": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/artifacts/checks/d57c6a95-3081-435b-9ad9-121165b50014.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797495405731,
+          "contentHash": "5a8bb3248d0be60f6e534367090945e1e2e0b84403c9eeb98c612c94c99f0ee0",
+          "revision": "47b7a625-25e6-4257-9274-140e222b43f8",
+          "inputFingerprint": "c90ff78f8eca2b1402f30b0e9cc409e35d00f6af984802a7519021da267c324b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "ef0f6c50-36d0-4911-a130-d3128fbbbbd7": [
+        {
+          "id": "778bc41b-71f7-4742-88a7-24d51ecc9553",
+          "scope": "project",
+          "report": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/artifacts/checks/778bc41b-71f7-4742-88a7-24d51ecc9553.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797495506959,
+          "contentHash": "93dbbd17e5da14b5e005e2b2766afb40d20b403681011bf703507aa0c90399a6",
+          "revision": "ef0f6c50-36d0-4911-a130-d3128fbbbbd7",
+          "inputFingerprint": "eccc265614b5a2ec133d5e8e9ca0365844869c3cfa871b841418cc5d6e99c389",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "56a44dd2-c60e-40a4-9d01-aca1bad61679": [
+        {
+          "id": "acb98f9e-e4d3-4759-a09c-5e681bf97576",
+          "scope": "project",
+          "report": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/artifacts/checks/acb98f9e-e4d3-4759-a09c-5e681bf97576.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797495520268,
+          "contentHash": "5c22516f88f41f459442695a74800260fdf8888feb5aab75fd4711275e286287",
+          "revision": "56a44dd2-c60e-40a4-9d01-aca1bad61679",
+          "inputFingerprint": "05a16414f317cc02a11fc076186bd5a90833c368cbecca09cf041e72a96cabd4",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "342a8f8e-bf18-4f9a-bf1f-74493c2c8ac5": [
+        {
+          "id": "99b2f884-d51b-4489-b0e5-4de3c3cc339d",
+          "scope": "project",
+          "report": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/artifacts/checks/99b2f884-d51b-4489-b0e5-4de3c3cc339d.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797495540339,
+          "contentHash": "d8030eab86e32e61535e90b376ce6a3b9a15cc4afcd4c375564fd5fb76c6bbdb",
+          "revision": "342a8f8e-bf18-4f9a-bf1f-74493c2c8ac5",
+          "inputFingerprint": "8ceee5bf08b2cd5f53387d8585185bc0bf8ab2b81da49937f7304af189c75cec",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "919362f6-bd5a-4a6b-ae47-a86ed7543afc",
+        "scope": "project",
+        "report": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/artifacts/checks/919362f6-bd5a-4a6b-ae47-a86ed7543afc.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797495094287,
+        "contentHash": "6529b062ea59e3b67a9ff06920564fb179cc8eb9c00a520f73154892578473d6",
+        "revision": null,
+        "inputFingerprint": "5b725aac8b0e788d3ee60ef706b6a36a0e00b1b6b2b6ce5b2589d28f582ab8fe",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "id": "d8c963ce-6dc1-4282-a0bf-d4e7b3e8a603",
+        "scope": "project",
+        "report": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/artifacts/checks/d8c963ce-6dc1-4282-a0bf-d4e7b3e8a603.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797495103792,
+        "contentHash": "6529b062ea59e3b67a9ff06920564fb179cc8eb9c00a520f73154892578473d6",
+        "revision": null,
+        "inputFingerprint": "5b725aac8b0e788d3ee60ef706b6a36a0e00b1b6b2b6ce5b2589d28f582ab8fe",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "id": "a90e5b87-e14b-421f-baaf-558e167da06f",
+        "scope": "project",
+        "report": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/artifacts/checks/a90e5b87-e14b-421f-baaf-558e167da06f.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797495112148,
+        "contentHash": "6529b062ea59e3b67a9ff06920564fb179cc8eb9c00a520f73154892578473d6",
+        "revision": null,
+        "inputFingerprint": "5b725aac8b0e788d3ee60ef706b6a36a0e00b1b6b2b6ce5b2589d28f582ab8fe",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "342a8f8e-bf18-4f9a-bf1f-74493c2c8ac5",
+      "id": "a7f7a57b-c1d9-449a-8ed6-9b4215b879b0-7"
+    },
+    "revisions": {
+      "9ae63f9b-10d6-456b-a6ac-283df67eb922": [],
+      "b82780fe-e561-47fb-bfe1-3a853ac62fd3": [],
+      "47b7a625-25e6-4257-9274-140e222b43f8": [],
+      "56a44dd2-c60e-40a4-9d01-aca1bad61679": [],
+      "342a8f8e-bf18-4f9a-bf1f-74493c2c8ac5": [
+        {
+          "scope": "full",
+          "id": "a7f7a57b-c1d9-449a-8ed6-9b4215b879b0-0",
+          "image": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/prev/frame-00-at-2s.png",
+          "time": 2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: SDGothic (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797495545582,
+          "contentHash": "c18297fbe9f8021fe7cc152f3a322967dd7292476d7b438f7503c33c1d82a9c9",
+          "revision": "342a8f8e-bf18-4f9a-bf1f-74493c2c8ac5",
+          "inputFingerprint": "8ceee5bf08b2cd5f53387d8585185bc0bf8ab2b81da49937f7304af189c75cec",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a7f7a57b-c1d9-449a-8ed6-9b4215b879b0-1",
+          "image": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/prev/frame-01-at-9s.png",
+          "time": 9,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: SDGothic (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797495545582,
+          "contentHash": "2501a676ec548262747817d0473d3ca262139ef537d36743cbc168fae342e2a5",
+          "revision": "342a8f8e-bf18-4f9a-bf1f-74493c2c8ac5",
+          "inputFingerprint": "8ceee5bf08b2cd5f53387d8585185bc0bf8ab2b81da49937f7304af189c75cec",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a7f7a57b-c1d9-449a-8ed6-9b4215b879b0-2",
+          "image": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/prev/frame-02-at-16s.png",
+          "time": 16,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: SDGothic (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797495545582,
+          "contentHash": "e5f437c93f9dc215553160694df7f6cc647fdc3a6757fbe87f216d330f2ffc9d",
+          "revision": "342a8f8e-bf18-4f9a-bf1f-74493c2c8ac5",
+          "inputFingerprint": "8ceee5bf08b2cd5f53387d8585185bc0bf8ab2b81da49937f7304af189c75cec",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a7f7a57b-c1d9-449a-8ed6-9b4215b879b0-3",
+          "image": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/prev/frame-03-at-24s.png",
+          "time": 24,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: SDGothic (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797495545583,
+          "contentHash": "5c2ef43c65840ececd9fd6bd31ef17fd55f482ed2bb9651eaa6c7167bb60b1f8",
+          "revision": "342a8f8e-bf18-4f9a-bf1f-74493c2c8ac5",
+          "inputFingerprint": "8ceee5bf08b2cd5f53387d8585185bc0bf8ab2b81da49937f7304af189c75cec",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a7f7a57b-c1d9-449a-8ed6-9b4215b879b0-4",
+          "image": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/prev/frame-04-at-33s.png",
+          "time": 33,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: SDGothic (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797495545583,
+          "contentHash": "8ff752a60ae04c2541897e3bb18fd49c5fa2a913e76ede8be4a51775e0ba8253",
+          "revision": "342a8f8e-bf18-4f9a-bf1f-74493c2c8ac5",
+          "inputFingerprint": "8ceee5bf08b2cd5f53387d8585185bc0bf8ab2b81da49937f7304af189c75cec",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a7f7a57b-c1d9-449a-8ed6-9b4215b879b0-5",
+          "image": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/prev/frame-05-at-42s.png",
+          "time": 42,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: SDGothic (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797495545583,
+          "contentHash": "b722b66123cc80b850cf889aa4ce88c470ade1cf38881845048ebf29428eb28d",
+          "revision": "342a8f8e-bf18-4f9a-bf1f-74493c2c8ac5",
+          "inputFingerprint": "8ceee5bf08b2cd5f53387d8585185bc0bf8ab2b81da49937f7304af189c75cec",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a7f7a57b-c1d9-449a-8ed6-9b4215b879b0-6",
+          "image": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/prev/frame-06-at-55s.png",
+          "time": 55,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: SDGothic (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797495545583,
+          "contentHash": "8e3cf0ed09768d0b4188ec62793a576edd17dbc29df61a3b742836af62a6a8cf",
+          "revision": "342a8f8e-bf18-4f9a-bf1f-74493c2c8ac5",
+          "inputFingerprint": "8ceee5bf08b2cd5f53387d8585185bc0bf8ab2b81da49937f7304af189c75cec",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a7f7a57b-c1d9-449a-8ed6-9b4215b879b0-7",
+          "image": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/.hyperframes/prev/frame-07-at-58.95s.png",
+          "time": 58.95,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Fonts failed: SDGothic (400 normal)"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797495545583,
+          "contentHash": "f0e795d59d135725645bbc73249da437a446feacb216e31453aa20b05775a3c9",
+          "revision": "342a8f8e-bf18-4f9a-bf1f-74493c2c8ac5",
+          "inputFingerprint": "8ceee5bf08b2cd5f53387d8585185bc0bf8ab2b81da49937f7304af189c75cec",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "6e35fcb0-d18f-475e-8760-b90c063b43ae",
+      "completedAt": 1797495648143,
+      "output": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/가입혜택_숏츠.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  }
+}

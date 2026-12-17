@@ -1,0 +1,1252 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 9,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 7 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "font_face_local_only",
+        "severity": "warning",
+        "message": "@font-face 'sdgothic' only names a font installed on this machine (src: local()). A local render uses the installed copy; a cloud render or another machine has none and falls back to a different font.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a url() source to the font file (.woff2) inside the project, or use a Google Fonts family, so every render draws the same glyphs."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s1",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s2\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s2",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s3\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s3",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s4\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s4",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s5\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s5",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s6\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s6",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s6\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s7\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s7",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s7\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 20,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 42.756,
+        "selector": "#s6 > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 830.77,
+          "top": 330,
+          "right": 960,
+          "bottom": 371,
+          "width": 129.23,
+          "height": 41
+        },
+        "containerSelector": "#s6-big",
+        "text": "06 / 07",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 830.77,
+          "y": 330,
+          "width": 129.23,
+          "height": 41
+        },
+        "firstSeen": 40.349,
+        "lastSeen": 50.27,
+        "occurrences": 33,
+        "heldMs": 9921.000000000007,
+        "times": [
+          40.349,
+          40.679,
+          41.01,
+          41.341,
+          41.672,
+          42.002,
+          42.333,
+          42.664,
+          42.756,
+          42.994,
+          43.325,
+          43.656,
+          43.987,
+          44.317,
+          44.648,
+          44.979,
+          45.309,
+          45.64,
+          45.971,
+          46.302,
+          46.632,
+          46.963,
+          47.294,
+          47.625,
+          47.955,
+          48.286,
+          48.617,
+          48.947,
+          49.278,
+          49.333,
+          49.609,
+          49.94,
+          50.27
+        ]
+      },
+      {
+        "selector": "#s1 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 837.97,
+          "y": 330,
+          "width": 122.03,
+          "height": 41
+        },
+        "time": 3.289,
+        "rect": {
+          "left": 837.97,
+          "top": 330,
+          "right": 960,
+          "bottom": 371,
+          "width": 122.03,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "01 / 07",
+        "message": "<div> \"01 / 07\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.289,
+        "lastSeen": 3.289,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.289
+        ]
+      },
+      {
+        "selector": "#s1-kicker",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 120,
+          "y": 280.17,
+          "width": 487.25,
+          "height": 51
+        },
+        "time": 3.289,
+        "rect": {
+          "left": 120,
+          "top": 280.17,
+          "right": 607.25,
+          "bottom": 331.17,
+          "width": 487.25,
+          "height": 51
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "대한항공 민경력 조종사회",
+        "message": "<div> \"대한항공 민경력 조종사회\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.289,
+        "lastSeen": 3.289,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.289
+        ]
+      },
+      {
+        "selector": "#s2 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 832.7,
+          "y": 330,
+          "width": 127.3,
+          "height": 41
+        },
+        "time": 9.867,
+        "rect": {
+          "left": 832.7,
+          "top": 330,
+          "right": 960,
+          "bottom": 371,
+          "width": 127.3,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "02 / 07",
+        "message": "<div> \"02 / 07\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.867,
+        "lastSeen": 9.867,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.867
+        ]
+      },
+      {
+        "selector": "#s2-r1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 620.09,
+          "y": 484,
+          "width": 281.91,
+          "height": 111
+        },
+        "time": 9.867,
+        "rect": {
+          "left": 620.09,
+          "top": 484,
+          "right": 902,
+          "bottom": 595,
+          "width": 281.91,
+          "height": 111
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "3만원 / 월",
+        "message": "<div> \"3만원 / 월\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.867,
+        "lastSeen": 9.867,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.867
+        ]
+      },
+      {
+        "selector": "#s2-r2 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 637.58,
+          "y": 814,
+          "width": 264.42,
+          "height": 111
+        },
+        "time": 9.867,
+        "rect": {
+          "left": 637.58,
+          "top": 814,
+          "right": 902,
+          "bottom": 925,
+          "width": 264.42,
+          "height": 111
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "1만원 / 월",
+        "message": "<div> \"1만원 / 월\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.867,
+        "lastSeen": 9.867,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.867
+        ]
+      },
+      {
+        "selector": "#s3 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 832.86,
+          "y": 330,
+          "width": 127.14,
+          "height": 41
+        },
+        "time": 16.444,
+        "rect": {
+          "left": 832.86,
+          "top": 330,
+          "right": 960,
+          "bottom": 371,
+          "width": 127.14,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "03 / 07",
+        "message": "<div> \"03 / 07\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.444,
+        "lastSeen": 16.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.444
+        ]
+      },
+      {
+        "selector": "#s3-r1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 376.3,
+          "y": 418.5,
+          "width": 525.7,
+          "height": 222
+        },
+        "time": 16.444,
+        "rect": {
+          "left": 376.3,
+          "top": 418.5,
+          "right": 902,
+          "bottom": 640.5,
+          "width": 525.7,
+          "height": 222
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "화환 + 축의금 20만원",
+        "message": "<div> \"화환 + 축의금 20만원\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.444,
+        "lastSeen": 16.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.444
+        ]
+      },
+      {
+        "selector": "#s3-r2 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 470.05,
+          "y": 824,
+          "width": 431.95,
+          "height": 111
+        },
+        "time": 16.444,
+        "rect": {
+          "left": 470.05,
+          "top": 824,
+          "right": 902,
+          "bottom": 935,
+          "width": 431.95,
+          "height": 111
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "현금 10만원",
+        "message": "<div> \"현금 10만원\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.444,
+        "lastSeen": 16.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.444
+        ]
+      },
+      {
+        "selector": "#s4 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 830.42,
+          "y": 330,
+          "width": 129.58,
+          "height": 41
+        },
+        "time": 23.022,
+        "rect": {
+          "left": 830.42,
+          "top": 330,
+          "right": 960,
+          "bottom": 371,
+          "width": 129.58,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "04 / 07",
+        "message": "<div> \"04 / 07\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 23.022,
+        "lastSeen": 23.022,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          23.022
+        ]
+      },
+      {
+        "selector": "#s4-r1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 376.3,
+          "y": 487.41,
+          "width": 525.7,
+          "height": 222
+        },
+        "time": 23.022,
+        "rect": {
+          "left": 376.3,
+          "top": 487.41,
+          "right": 902,
+          "bottom": 709.41,
+          "width": 525.7,
+          "height": 222
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "조화 + 조의금 20만원",
+        "message": "<div> \"조화 + 조의금 20만원\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 23.022,
+        "lastSeen": 23.022,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          23.022
+        ]
+      },
+      {
+        "selector": "#s5 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 832.94,
+          "y": 330,
+          "width": 127.06,
+          "height": 41
+        },
+        "time": 29.6,
+        "rect": {
+          "left": 832.94,
+          "top": 330,
+          "right": 960,
+          "bottom": 371,
+          "width": 127.06,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "05 / 07",
+        "message": "<div> \"05 / 07\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 29.6,
+        "lastSeen": 36.178,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          29.6,
+          36.178
+        ]
+      },
+      {
+        "selector": "#s5-r1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 666.02,
+          "y": 474,
+          "width": 235.98,
+          "height": 111
+        },
+        "time": 36.178,
+        "rect": {
+          "left": 666.02,
+          "top": 474,
+          "right": 902,
+          "bottom": 585,
+          "width": 235.98,
+          "height": 111
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "기념품",
+        "message": "<div> \"기념품\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 36.178,
+        "lastSeen": 36.178,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          36.178
+        ]
+      },
+      {
+        "selector": "#s5-r2 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 455.42,
+          "y": 768.5,
+          "width": 446.58,
+          "height": 222
+        },
+        "time": 36.178,
+        "rect": {
+          "left": 455.42,
+          "top": 768.5,
+          "right": 902,
+          "bottom": 990.5,
+          "width": 446.58,
+          "height": 222
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "50만원 상당 퇴직 기념품",
+        "message": "<div> \"50만원 상당 퇴직 기념품\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 36.178,
+        "lastSeen": 36.178,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          36.178
+        ]
+      },
+      {
+        "selector": "#s6 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 830.77,
+          "y": 330,
+          "width": 129.23,
+          "height": 41
+        },
+        "time": 42.756,
+        "rect": {
+          "left": 830.77,
+          "top": 330,
+          "right": 960,
+          "bottom": 371,
+          "width": 129.23,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "06 / 07",
+        "message": "<div> \"06 / 07\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 42.756,
+        "lastSeen": 49.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          42.756,
+          49.333
+        ]
+      },
+      {
+        "selector": "#s6-k",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 120,
+          "y": 205.5,
+          "width": 379.22,
+          "height": 51
+        },
+        "time": 42.756,
+        "rect": {
+          "left": 120,
+          "top": 205.5,
+          "right": 499.22,
+          "bottom": 256.5,
+          "width": 379.22,
+          "height": 51
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "기장 승격 축하 선물",
+        "message": "<div> \"기장 승격 축하 선물\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 42.756,
+        "lastSeen": 49.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          42.756,
+          49.333
+        ]
+      },
+      {
+        "selector": "#s6-big",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 120,
+          "y": 260.5,
+          "width": 945.09,
+          "height": 288
+        },
+        "time": 42.756,
+        "rect": {
+          "left": 120,
+          "top": 260.5,
+          "right": 1065.09,
+          "bottom": 548.5,
+          "width": 945.09,
+          "height": 288
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "100만원 상한",
+        "message": "<div> \"100만원 상한\" is outside the safe area: YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 42.756,
+        "lastSeen": 49.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          42.756,
+          49.333
+        ]
+      },
+      {
+        "selector": "#s6-b1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 772,
+          "y": 576.5,
+          "width": 188,
+          "height": 87
+        },
+        "time": 49.333,
+        "rect": {
+          "left": 772,
+          "top": 576.5,
+          "right": 960,
+          "bottom": 663.5,
+          "width": 188,
+          "height": 87
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "100%",
+        "message": "<div> \"100%\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 49.333,
+        "lastSeen": 49.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          49.333
+        ]
+      },
+      {
+        "selector": "#s6-b2 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 818.52,
+          "y": 766.5,
+          "width": 141.48,
+          "height": 87
+        },
+        "time": 49.333,
+        "rect": {
+          "left": 818.52,
+          "top": 766.5,
+          "right": 960,
+          "bottom": 853.5,
+          "width": 141.48,
+          "height": 87
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "75%",
+        "message": "<div> \"75%\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 49.333,
+        "lastSeen": 49.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          49.333
+        ]
+      },
+      {
+        "selector": "#s6-b3 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 808.64,
+          "y": 956.5,
+          "width": 151.36,
+          "height": 87
+        },
+        "time": 49.333,
+        "rect": {
+          "left": 808.64,
+          "top": 956.5,
+          "right": 960,
+          "bottom": 1043.5,
+          "width": 151.36,
+          "height": 87
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "50%",
+        "message": "<div> \"50%\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 49.333,
+        "lastSeen": 49.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          49.333
+        ]
+      },
+      {
+        "selector": "#s7 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 833.78,
+          "y": 330,
+          "width": 126.22,
+          "height": 41
+        },
+        "time": 55.911,
+        "rect": {
+          "left": 833.78,
+          "top": 330,
+          "right": 960,
+          "bottom": 371,
+          "width": 126.22,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "07 / 07",
+        "message": "<div> \"07 / 07\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 55.911,
+        "lastSeen": 59.167,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          55.911,
+          59.167
+        ]
+      }
+    ],
+    "duration": 59.2,
+    "samples": [
+      3.289,
+      9.867,
+      16.444,
+      23.022,
+      29.6,
+      36.178,
+      42.756,
+      49.333,
+      55.911,
+      59.167
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 21,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.86:1; WCAG AA requires 3:1.",
+        "text": "01 / 07",
+        "fg": "rgb(105,128,157)",
+        "bg": "rgb(20,57,102)",
+        "ratio": 2.86,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(110,132,160)",
+        "large": true,
+        "selector": "div > section:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 837.96875,
+          "y": 330,
+          "width": 122.03125,
+          "height": 41
+        },
+        "time": 3.289,
+        "times": [
+          3.289
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.86:1; WCAG AA requires 3:1.",
+        "text": "03 / 07",
+        "fg": "rgb(105,128,157)",
+        "bg": "rgb(20,57,102)",
+        "ratio": 2.86,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(110,132,160)",
+        "large": true,
+        "selector": "div > section:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 832.859375,
+          "y": 330,
+          "width": 127.140625,
+          "height": 41
+        },
+        "time": 16.444,
+        "times": [
+          16.444
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.86:1; WCAG AA requires 3:1.",
+        "text": "05 / 07",
+        "fg": "rgb(105,128,157)",
+        "bg": "rgb(20,57,102)",
+        "ratio": 2.86,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(110,132,160)",
+        "large": true,
+        "selector": "div > section:nth-of-type(5) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 832.9375,
+          "y": 330,
+          "width": 127.0625,
+          "height": 41
+        },
+        "time": 29.6,
+        "times": [
+          29.6
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.86:1; WCAG AA requires 3:1.",
+        "text": "06 / 07",
+        "fg": "rgb(105,128,157)",
+        "bg": "rgb(20,57,102)",
+        "ratio": 2.86,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(110,132,160)",
+        "large": true,
+        "selector": "div > section:nth-of-type(6) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 830.765625,
+          "y": 330,
+          "width": 129.234375,
+          "height": 41
+        },
+        "time": 42.756,
+        "times": [
+          42.756
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.86:1; WCAG AA requires 3:1.",
+        "text": "07 / 07",
+        "fg": "rgb(105,128,157)",
+        "bg": "rgb(20,57,102)",
+        "ratio": 2.86,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(110,132,160)",
+        "large": true,
+        "selector": "div > section:nth-of-type(7) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 833.78125,
+          "y": 330,
+          "width": 126.21875,
+          "height": 41
+        },
+        "time": 55.911,
+        "times": [
+          55.911
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      3.289,
+      16.444,
+      29.6,
+      42.756,
+      55.911
+    ],
+    "checked": 26,
+    "passed": 21
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.62 s (1.87–6.50 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 1.873,
+        "seconds": 4.622,
+        "floorSeconds": 3,
+        "until": 6.495
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 5.25 s (14.49–19.73 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 14.488,
+        "seconds": 5.245,
+        "floorSeconds": 3,
+        "until": 19.733
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.00 s (23.48–27.48 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 23.48,
+        "seconds": 3.997,
+        "floorSeconds": 3,
+        "until": 27.477
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.37 s (30.85–34.22 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 30.849,
+        "seconds": 3.372,
+        "floorSeconds": 3,
+        "until": 34.221
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.75 s (34.85–38.59 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 34.846,
+        "seconds": 3.746,
+        "floorSeconds": 3,
+        "until": 38.592
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"감사합니다\" (1 word) is on screen 1.50 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "감사합니다",
+        "selector": "#s7-thanks",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 120,
+          "y": 814.19,
+          "width": 626.25,
+          "height": 180
+        },
+        "time": 57.701,
+        "words": 1,
+        "seconds": 1.503,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 57.327,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 57.451,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 57.576,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 57.701,
+            "opacity": 0.59,
+            "heightPx": 180
+          },
+          {
+            "time": 57.826,
+            "opacity": 0.87,
+            "heightPx": 180
+          },
+          {
+            "time": 57.951,
+            "opacity": 0.99,
+            "heightPx": 180
+          },
+          {
+            "time": 58.076,
+            "opacity": 1,
+            "heightPx": 180
+          },
+          {
+            "time": 58.7,
+            "opacity": 1,
+            "heightPx": 180
+          },
+          {
+            "time": 58.825,
+            "opacity": 1,
+            "heightPx": 180
+          },
+          {
+            "time": 58.95,
+            "opacity": 1,
+            "heightPx": 180
+          },
+          {
+            "time": 59.075,
+            "opacity": 1,
+            "heightPx": 180
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 474
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

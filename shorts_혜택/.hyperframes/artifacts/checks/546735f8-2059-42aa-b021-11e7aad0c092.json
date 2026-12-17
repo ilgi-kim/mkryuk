@@ -1,0 +1,1541 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 9,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 7 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "font_face_local_only",
+        "severity": "warning",
+        "message": "@font-face 'sdgothic' only names a font installed on this machine (src: local()). A local render uses the installed copy; a cloud render or another machine has none and falls back to a different font.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a url() source to the font file (.woff2) inside the project, or use a Google Fonts family, so every render draws the same glyphs."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s1\"> is a timeline element that contains nested <div id=\"s1-kicker\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s1",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s2\"> is a timeline element that contains nested <div id=\"s2-k\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s2",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s3\"> is a timeline element that contains nested <div id=\"s3-k\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s3",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s4\"> is a timeline element that contains nested <div id=\"s4-k\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s4",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s5\"> is a timeline element that contains nested <div id=\"s5-k\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s5",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s6\"> is a timeline element that contains nested <div id=\"s6-k\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s6",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s6\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s7\"> is a timeline element that contains nested <div id=\"s7-k\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s7",
+        "dataAttributes": {},
+        "sourceFile": "/Users/kim/Documents/민경력회_설문허브/shorts_혜택/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s7\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 36,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#s1-kicker",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 352,
+          "width": 412.13,
+          "height": 41
+        },
+        "time": 3.289,
+        "rect": {
+          "left": 96,
+          "top": 352,
+          "right": 508.13,
+          "bottom": 393,
+          "width": 412.13,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "대한항공 민경력 조종사회",
+        "message": "<div> \"대한항공 민경력 조종사회\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.289,
+        "lastSeen": 3.289,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.289
+        ]
+      },
+      {
+        "selector": "#s1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 876.33,
+          "y": 352,
+          "width": 107.67,
+          "height": 36
+        },
+        "time": 3.289,
+        "rect": {
+          "left": 876.33,
+          "top": 352,
+          "right": 984,
+          "bottom": 388,
+          "width": 107.67,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "01 / 07",
+        "message": "<div> \"01 / 07\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.289,
+        "lastSeen": 3.289,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.289
+        ]
+      },
+      {
+        "selector": "#s1-h1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 427,
+          "width": 482.55,
+          "height": 252.11
+        },
+        "time": 3.289,
+        "rect": {
+          "left": 96,
+          "top": 427,
+          "right": 578.55,
+          "bottom": 679.11,
+          "width": 482.55,
+          "height": 252.11
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "가입 혜택 한눈에 보기",
+        "message": "<div> \"가입 혜택 한눈에 보기\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.289,
+        "lastSeen": 3.289,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.289
+        ]
+      },
+      {
+        "selector": "#s1-sub",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 748,
+          "width": 489.17,
+          "height": 48
+        },
+        "time": 3.289,
+        "rect": {
+          "left": 96,
+          "top": 748,
+          "right": 585.17,
+          "bottom": 796,
+          "width": 489.17,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "2026. 5. 13. 회칙(정리본) 기준",
+        "message": "<div> \"2026. 5. 13. 회칙(정리본) 기준\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.289,
+        "lastSeen": 3.289,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.289
+        ]
+      },
+      {
+        "selector": "#s1-chip > span:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 644.22,
+          "y": 920,
+          "width": 148.92,
+          "height": 48
+        },
+        "time": 3.289,
+        "rect": {
+          "left": 644.22,
+          "top": 920,
+          "right": 793.14,
+          "bottom": 968,
+          "width": 148.92,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "기장 승격",
+        "message": "<span> \"기장 승격\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.289,
+        "lastSeen": 3.289,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.289
+        ]
+      },
+      {
+        "selector": "#s2-k",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 352,
+          "width": 118.94,
+          "height": 41
+        },
+        "time": 9.867,
+        "rect": {
+          "left": 96,
+          "top": 352,
+          "right": 214.94,
+          "bottom": 393,
+          "width": 118.94,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "월 회비",
+        "message": "<div> \"월 회비\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.867,
+        "lastSeen": 9.867,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.867
+        ]
+      },
+      {
+        "selector": "#s2 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 871.67,
+          "y": 352,
+          "width": 112.33,
+          "height": 36
+        },
+        "time": 9.867,
+        "rect": {
+          "left": 871.67,
+          "top": 352,
+          "right": 984,
+          "bottom": 388,
+          "width": 112.33,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "02 / 07",
+        "message": "<div> \"02 / 07\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.867,
+        "lastSeen": 9.867,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.867
+        ]
+      },
+      {
+        "selector": "#s2-r1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 679.89,
+          "y": 547,
+          "width": 250.11,
+          "height": 96
+        },
+        "time": 9.867,
+        "rect": {
+          "left": 679.89,
+          "top": 547,
+          "right": 930,
+          "bottom": 643,
+          "width": 250.11,
+          "height": 96
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "3만원 / 월",
+        "message": "<div> \"3만원 / 월\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.867,
+        "lastSeen": 9.867,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.867
+        ]
+      },
+      {
+        "selector": "#s2-r2 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 695.09,
+          "y": 847,
+          "width": 234.91,
+          "height": 96
+        },
+        "time": 9.867,
+        "rect": {
+          "left": 695.09,
+          "top": 847,
+          "right": 930,
+          "bottom": 943,
+          "width": 234.91,
+          "height": 96
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "1만원 / 월",
+        "message": "<div> \"1만원 / 월\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.867,
+        "lastSeen": 9.867,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.867
+        ]
+      },
+      {
+        "selector": "#s2-cap",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 325.08,
+          "y": 1210.05,
+          "width": 429.84,
+          "height": 48
+        },
+        "time": 9.867,
+        "rect": {
+          "left": 325.08,
+          "top": 1210.05,
+          "right": 754.92,
+          "bottom": 1258.05,
+          "width": 429.84,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "정회원 3만원 · 준회원 1만원",
+        "message": "<div> \"정회원 3만원 · 준회원 1만원\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.867,
+        "lastSeen": 9.867,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.867
+        ]
+      },
+      {
+        "selector": "#s3-k",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 352,
+          "width": 320.16,
+          "height": 41
+        },
+        "time": 16.444,
+        "rect": {
+          "left": 96,
+          "top": 352,
+          "right": 416.16,
+          "bottom": 393,
+          "width": 320.16,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "경조사 지원 — 경사",
+        "message": "<div> \"경조사 지원 — 경사\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.444,
+        "lastSeen": 16.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.444
+        ]
+      },
+      {
+        "selector": "#s3 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 871.83,
+          "y": 352,
+          "width": 112.17,
+          "height": 36
+        },
+        "time": 16.444,
+        "rect": {
+          "left": 871.83,
+          "top": 352,
+          "right": 984,
+          "bottom": 388,
+          "width": 112.17,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "03 / 07",
+        "message": "<div> \"03 / 07\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.444,
+        "lastSeen": 16.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.444
+        ]
+      },
+      {
+        "selector": "#s3-r1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 472.88,
+          "y": 519,
+          "width": 457.12,
+          "height": 192
+        },
+        "time": 16.444,
+        "rect": {
+          "left": 472.88,
+          "top": 519,
+          "right": 930,
+          "bottom": 711,
+          "width": 457.12,
+          "height": 192
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "화환 + 축의금 20만원",
+        "message": "<div> \"화환 + 축의금 20만원\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.444,
+        "lastSeen": 16.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.444
+        ]
+      },
+      {
+        "selector": "#s3-r2 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 554.39,
+          "y": 897,
+          "width": 375.61,
+          "height": 96
+        },
+        "time": 16.444,
+        "rect": {
+          "left": 554.39,
+          "top": 897,
+          "right": 930,
+          "bottom": 993,
+          "width": 375.61,
+          "height": 96
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "현금 10만원",
+        "message": "<div> \"현금 10만원\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.444,
+        "lastSeen": 16.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.444
+        ]
+      },
+      {
+        "selector": "#s3-cap",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 377.09,
+          "y": 1210,
+          "width": 325.82,
+          "height": 48
+        },
+        "time": 16.444,
+        "rect": {
+          "left": 377.09,
+          "top": 1210,
+          "right": 702.91,
+          "bottom": 1258,
+          "width": 325.82,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "본인 결혼 · 자녀 출산",
+        "message": "<div> \"본인 결혼 · 자녀 출산\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.444,
+        "lastSeen": 16.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.444
+        ]
+      },
+      {
+        "selector": "#s4-k",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 352,
+          "width": 320.16,
+          "height": 41
+        },
+        "time": 23.022,
+        "rect": {
+          "left": 96,
+          "top": 352,
+          "right": 416.16,
+          "bottom": 393,
+          "width": 320.16,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "경조사 지원 — 조사",
+        "message": "<div> \"경조사 지원 — 조사\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 23.022,
+        "lastSeen": 23.022,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          23.022
+        ]
+      },
+      {
+        "selector": "#s4 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 869.66,
+          "y": 352,
+          "width": 114.34,
+          "height": 36
+        },
+        "time": 23.022,
+        "rect": {
+          "left": 869.66,
+          "top": 352,
+          "right": 984,
+          "bottom": 388,
+          "width": 114.34,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "04 / 07",
+        "message": "<div> \"04 / 07\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 23.022,
+        "lastSeen": 23.022,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          23.022
+        ]
+      },
+      {
+        "selector": "#s4-r1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 537.73,
+          "y": 466,
+          "width": 388.74,
+          "height": 288
+        },
+        "time": 23.022,
+        "rect": {
+          "left": 537.73,
+          "top": 466,
+          "right": 926.47,
+          "bottom": 754,
+          "width": 388.74,
+          "height": 288
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "조화 + 조의금 20만원",
+        "message": "<div> \"조화 + 조의금 20만원\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 23.022,
+        "lastSeen": 23.022,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          23.022
+        ]
+      },
+      {
+        "selector": "#s5-k",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 352,
+          "width": 153.8,
+          "height": 41
+        },
+        "time": 29.6,
+        "rect": {
+          "left": 96,
+          "top": 352,
+          "right": 249.8,
+          "bottom": 393,
+          "width": 153.8,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "복지 사업",
+        "message": "<div> \"복지 사업\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 29.6,
+        "lastSeen": 36.178,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          29.6,
+          36.178
+        ]
+      },
+      {
+        "selector": "#s5 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 871.88,
+          "y": 352,
+          "width": 112.12,
+          "height": 36
+        },
+        "time": 29.6,
+        "rect": {
+          "left": 871.88,
+          "top": 352,
+          "right": 984,
+          "bottom": 388,
+          "width": 112.12,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "05 / 07",
+        "message": "<div> \"05 / 07\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 29.6,
+        "lastSeen": 36.178,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          29.6,
+          36.178
+        ]
+      },
+      {
+        "selector": "#s5-r1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 724.8,
+          "y": 562,
+          "width": 205.2,
+          "height": 96
+        },
+        "time": 36.178,
+        "rect": {
+          "left": 724.8,
+          "top": 562,
+          "right": 930,
+          "bottom": 658,
+          "width": 205.2,
+          "height": 96
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "기념품",
+        "message": "<div> \"기념품\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 36.178,
+        "lastSeen": 36.178,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          36.178
+        ]
+      },
+      {
+        "selector": "#s5-r2 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 541.67,
+          "y": 844,
+          "width": 388.33,
+          "height": 192
+        },
+        "time": 36.178,
+        "rect": {
+          "left": 541.67,
+          "top": 844,
+          "right": 930,
+          "bottom": 1036,
+          "width": 388.33,
+          "height": 192
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "50만원 상당 퇴직 기념품",
+        "message": "<div> \"50만원 상당 퇴직 기념품\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 36.178,
+        "lastSeen": 36.178,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          36.178
+        ]
+      },
+      {
+        "selector": "#s6-k",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 352,
+          "width": 321.95,
+          "height": 41
+        },
+        "time": 42.756,
+        "rect": {
+          "left": 96,
+          "top": 352,
+          "right": 417.95,
+          "bottom": 393,
+          "width": 321.95,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "기장 승격 축하 선물",
+        "message": "<div> \"기장 승격 축하 선물\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 42.756,
+        "lastSeen": 49.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          42.756,
+          49.333
+        ]
+      },
+      {
+        "selector": "#s6 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 869.97,
+          "y": 352,
+          "width": 114.03,
+          "height": 36
+        },
+        "time": 42.756,
+        "rect": {
+          "left": 869.97,
+          "top": 352,
+          "right": 984,
+          "bottom": 388,
+          "width": 114.03,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "06 / 07",
+        "message": "<div> \"06 / 07\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 42.756,
+        "lastSeen": 49.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          42.756,
+          49.333
+        ]
+      },
+      {
+        "selector": "#s6-big",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 407,
+          "width": 898.19,
+          "height": 276
+        },
+        "time": 42.756,
+        "rect": {
+          "left": 96,
+          "top": 407,
+          "right": 994.19,
+          "bottom": 683,
+          "width": 898.19,
+          "height": 276
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "100만원 상한",
+        "message": "<div> \"100만원 상한\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 42.756,
+        "lastSeen": 49.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          42.756,
+          49.333
+        ]
+      },
+      {
+        "selector": "#s6-b1 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 706,
+          "width": 236.11,
+          "height": 53
+        },
+        "time": 49.333,
+        "rect": {
+          "left": 96,
+          "top": 706,
+          "right": 332.11,
+          "bottom": 759,
+          "width": 236.11,
+          "height": 53
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "가입 7년 이상",
+        "message": "<div> \"가입 7년 이상\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 49.333,
+        "lastSeen": 49.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          49.333
+        ]
+      },
+      {
+        "selector": "#s6-b1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 816.89,
+          "y": 700,
+          "width": 167.11,
+          "height": 77
+        },
+        "time": 49.333,
+        "rect": {
+          "left": 816.89,
+          "top": 700,
+          "right": 984,
+          "bottom": 777,
+          "width": 167.11,
+          "height": 77
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "100%",
+        "message": "<div> \"100%\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 49.333,
+        "lastSeen": 49.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          49.333
+        ]
+      },
+      {
+        "selector": "#s6-b2 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 886,
+          "width": 151.14,
+          "height": 53
+        },
+        "time": 49.333,
+        "rect": {
+          "left": 96,
+          "top": 886,
+          "right": 247.14,
+          "bottom": 939,
+          "width": 151.14,
+          "height": 53
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "가입 6년",
+        "message": "<div> \"가입 6년\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 49.333,
+        "lastSeen": 49.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          49.333
+        ]
+      },
+      {
+        "selector": "#s6-b2 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 858.23,
+          "y": 880,
+          "width": 125.77,
+          "height": 77
+        },
+        "time": 49.333,
+        "rect": {
+          "left": 858.23,
+          "top": 880,
+          "right": 984,
+          "bottom": 957,
+          "width": 125.77,
+          "height": 77
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "75%",
+        "message": "<div> \"75%\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 49.333,
+        "lastSeen": 49.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          49.333
+        ]
+      },
+      {
+        "selector": "#s6-b3 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 1066,
+          "width": 148.33,
+          "height": 53
+        },
+        "time": 49.333,
+        "rect": {
+          "left": 96,
+          "top": 1066,
+          "right": 244.33,
+          "bottom": 1119,
+          "width": 148.33,
+          "height": 53
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "가입 5년",
+        "message": "<div> \"가입 5년\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 49.333,
+        "lastSeen": 49.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          49.333
+        ]
+      },
+      {
+        "selector": "#s6-b3 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 849.47,
+          "y": 1060,
+          "width": 134.53,
+          "height": 77
+        },
+        "time": 49.333,
+        "rect": {
+          "left": 849.47,
+          "top": 1060,
+          "right": 984,
+          "bottom": 1137,
+          "width": 134.53,
+          "height": 77
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "50%",
+        "message": "<div> \"50%\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 49.333,
+        "lastSeen": 49.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          49.333
+        ]
+      },
+      {
+        "selector": "#s7-k",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 352,
+          "width": 223.48,
+          "height": 41
+        },
+        "time": 55.911,
+        "rect": {
+          "left": 96,
+          "top": 352,
+          "right": 319.48,
+          "bottom": 393,
+          "width": 223.48,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "자세한 내용은",
+        "message": "<div> \"자세한 내용은\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 55.911,
+        "lastSeen": 59.167,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          55.911,
+          59.167
+        ]
+      },
+      {
+        "selector": "#s7 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 872.63,
+          "y": 352,
+          "width": 111.37,
+          "height": 36
+        },
+        "time": 55.911,
+        "rect": {
+          "left": 872.63,
+          "top": 352,
+          "right": 984,
+          "bottom": 388,
+          "width": 111.37,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "07 / 07",
+        "message": "<div> \"07 / 07\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 55.911,
+        "lastSeen": 59.167,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          55.911,
+          59.167
+        ]
+      },
+      {
+        "selector": "#s7-h1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 427,
+          "width": 600.06,
+          "height": 129
+        },
+        "time": 55.911,
+        "rect": {
+          "left": 96,
+          "top": 427,
+          "right": 696.06,
+          "bottom": 556,
+          "width": 600.06,
+          "height": 129
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "회칙 원문 확인",
+        "message": "<div> \"회칙 원문 확인\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 55.911,
+        "lastSeen": 59.167,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          55.911,
+          59.167
+        ]
+      },
+      {
+        "selector": "#s7-sub",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 748,
+          "width": 526.5,
+          "height": 48
+        },
+        "time": 55.911,
+        "rect": {
+          "left": 96,
+          "top": 748,
+          "right": 622.5,
+          "bottom": 796,
+          "width": 526.5,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "궁금한 점은 에게 문의 민경력 총무",
+        "message": "<div> \"궁금한 점은 에게 문의 민경력 총무\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 55.911,
+        "lastSeen": 59.167,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          55.911,
+          59.167
+        ]
+      },
+      {
+        "selector": "#s7-thanks",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 950,
+          "width": 507.02,
+          "height": 144
+        },
+        "time": 59.167,
+        "rect": {
+          "left": 96,
+          "top": 950,
+          "right": 603.02,
+          "bottom": 1094,
+          "width": 507.02,
+          "height": 144
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "감사합니다",
+        "message": "<div> \"감사합니다\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 59.167,
+        "lastSeen": 59.167,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          59.167
+        ]
+      }
+    ],
+    "duration": 59.2,
+    "samples": [
+      3.289,
+      9.867,
+      16.444,
+      23.022,
+      29.6,
+      36.178,
+      42.756,
+      49.333,
+      55.911,
+      59.167
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 36,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.289,
+      16.444,
+      29.6,
+      42.756,
+      55.911
+    ],
+    "checked": 27,
+    "passed": 27
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.62 s (1.87–6.50 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 1.873,
+        "seconds": 4.622,
+        "floorSeconds": 3,
+        "until": 6.495
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.12 s (15.61–19.73 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 15.612,
+        "seconds": 4.121,
+        "floorSeconds": 3,
+        "until": 19.733
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.37 s (30.85–34.22 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 30.849,
+        "seconds": 3.372,
+        "floorSeconds": 3,
+        "until": 34.221
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"감사합니다\" (1 word) is on screen 1.50 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "감사합니다",
+        "selector": "#s7-thanks",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96,
+          "y": 962.29,
+          "width": 507.02,
+          "height": 144
+        },
+        "time": 57.701,
+        "words": 1,
+        "seconds": 1.503,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 57.327,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 57.451,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 57.576,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 57.701,
+            "opacity": 0.59,
+            "heightPx": 144
+          },
+          {
+            "time": 57.826,
+            "opacity": 0.87,
+            "heightPx": 144
+          },
+          {
+            "time": 57.951,
+            "opacity": 0.99,
+            "heightPx": 144
+          },
+          {
+            "time": 58.076,
+            "opacity": 1,
+            "heightPx": 144
+          },
+          {
+            "time": 58.7,
+            "opacity": 1,
+            "heightPx": 144
+          },
+          {
+            "time": 58.825,
+            "opacity": 1,
+            "heightPx": 144
+          },
+          {
+            "time": 58.95,
+            "opacity": 1,
+            "heightPx": 144
+          },
+          {
+            "time": 59.075,
+            "opacity": 1,
+            "heightPx": 144
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 474
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}
