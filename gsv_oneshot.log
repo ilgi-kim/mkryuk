@@ -1,0 +1,32 @@
+M rc 0 nce): ['경조사의 신청은 발생일로부터 십이 개월 안에 하시면 됩니다.']
+############ Predict Semantic Token ############
+T2S Decoding EOS [201 -> 339]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+1.518	0.237	22.769	5.496
+74.70s → /Users/kim/Documents/민경력회_설문허브/voice_test/가입혜택_GSV_M.wav (32s 소요)
+          | 104/1500 [00:01<00:17, 78.49it/s]
+  7%|▋         | 112/1500 [00:01<00:17, 78.38it/s]
+  8%|▊         | 120/1500 [00:01<00:17, 78.31it/s]
+  9%|▊         | 128/1500 [00:01<00:17, 78.45it/s]
+  9%|▉         | 136/1500 [00:01<00:17, 78.03it/s]
+  9%|▉         | 137/1500 [00:01<00:17, 75.97it/s]
+
+GSV M 74.7 s → /Users/kim/Documents/민경력회_설문허브/voice_test/가입혜택_GSV_M.mp3
+F rc 0 nce): ['경조사의 신청은 발생일로부터 십이 개월 안에 하시면 됩니다.']
+############ Predict Semantic Token ############
+T2S Decoding EOS [204 -> 365]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.706	0.179	23.544	5.685
+76.22s → /Users/kim/Documents/민경력회_설문허브/voice_test/가입혜택_GSV_F.wav (31s 소요)
+          | 125/1500 [00:01<00:17, 78.45it/s]
+  9%|▉         | 133/1500 [00:01<00:17, 78.35it/s]
+  9%|▉         | 141/1500 [00:01<00:17, 78.00it/s]
+ 10%|▉         | 149/1500 [00:01<00:17, 77.65it/s]
+ 10%|█         | 157/1500 [00:02<00:17, 77.18it/s]
+ 11%|█         | 160/1500 [00:02<00:17, 76.33it/s]
+
+GSV F 76.22 s → /Users/kim/Documents/민경력회_설문허브/voice_test/가입혜택_GSV_F.mp3
+DONE
+EXIT=0

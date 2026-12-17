@@ -1,0 +1,23 @@
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 2096.45it/s]
+[transformers] You are using a model of type `qwen3_tts` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+  Initialized encoder codebooks
+Loaded speech tokenizer from /Users/kim/.cache/huggingface/hub/models--mlx-community--Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit/snapshots/41d3337e8b7f2843a75841595fc14e4b9a7a4b96/speech_tokenizer
+model loaded
+M 1 6.24 s
+M 2 4.64 s
+M 3 13.84 s
+M 4 8.4 s
+M 5 9.2 s
+M 6 11.28 s
+M 7 7.52 s
+QWEN M ryan 62.92 s → /Users/kim/Documents/민경력회_설문허브/voice_test/가입혜택_QWEN_M.mp3
+F 1 7.68 s
+F 2 5.04 s
+F 3 11.84 s
+F 4 8.32 s
+F 5 12.0 s
+F 6 12.96 s
+F 7 8.24 s
+QWEN F sohee 67.88 s → /Users/kim/Documents/민경력회_설문허브/voice_test/가입혜택_QWEN_F.mp3
+DONE
+EXIT=0
