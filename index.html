@@ -85,31 +85,31 @@
 
     <a class="card" href="#form2" data-key="form2">
       <span class="num">2</span>
-      <span class="txt"><span class="label">경조사</span><span class="desc">경조사 지원 신청</span></span>
+      <span class="txt"><span class="label">가입 신청서</span><span class="desc">회원 가입 신청</span></span>
       <span class="chev">›</span>
     </a>
 
     <a class="card" href="#form3" data-key="form3">
       <span class="num">3</span>
-      <span class="txt"><span class="label">소모임</span><span class="desc">소모임 지원 신청</span></span>
+      <span class="txt"><span class="label">경조사</span><span class="desc">경조사 지원 신청</span></span>
       <span class="chev">›</span>
     </a>
 
     <a class="card" href="#form4" data-key="form4">
       <span class="num">4</span>
-      <span class="txt"><span class="label">교육 지원</span><span class="desc">교육 · 자격 지원 신청</span></span>
+      <span class="txt"><span class="label">소모임</span><span class="desc">소모임 지원 신청</span></span>
       <span class="chev">›</span>
     </a>
 
     <a class="card" href="#form5" data-key="form5">
       <span class="num">5</span>
-      <span class="txt"><span class="label">탈퇴</span><span class="desc">회원 탈퇴 신청</span></span>
+      <span class="txt"><span class="label">교육 지원</span><span class="desc">교육 · 자격 지원 신청</span></span>
       <span class="chev">›</span>
     </a>
 
-    <a class="card soon" href="#" data-key="form6" aria-disabled="true">
+    <a class="card" href="#form6" data-key="form6">
       <span class="num">6</span>
-      <span class="txt"><span class="label">준비 중</span><span class="desc">추후 안내 예정</span></span>
+      <span class="txt"><span class="label">탈퇴</span><span class="desc">회원 탈퇴 신청</span></span>
       <span class="chev">›</span>
     </a>
 
@@ -142,12 +142,12 @@
    빈 문자열이면 '준비 중' 카드로 표시됩니다.
 ──────────────────────────────────────────────── */
 const FORM_LINKS = {
-  form1: "https://docs.google.com/document/d/1b0DPQENP1whEMN4zm_hytWPctow8aHD0Hr___HrUv74/edit?usp=sharing",   // 회칙 (Google Docs)
-  form2: "https://forms.gle/vq8uEe2yGfnUiTy39",   // 경조사
-  form3: "https://forms.gle/snW3kYLfjHUHH3bQ8",   // 소모임
-  form4: "https://forms.gle/96by38EJAsm1AVpY8",   // 교육 지원
-  form5: "https://forms.gle/pFYu1RYsrCPxSCuw6",   // 탈퇴
-  form6: "",   // 공란
+  form1: "https://docs.google.com/document/d/1b0DPQENP1whEMN4zm_hytWPctow8aHD0Hr___HrUv74/edit?usp=sharing",   // 1 회칙 (Google Docs)
+  form2: "https://forms.gle/PX818NiavgefGtqLA",   // 2 가입 신청서
+  form3: "https://forms.gle/vq8uEe2yGfnUiTy39",   // 3 경조사
+  form4: "https://forms.gle/snW3kYLfjHUHH3bQ8",   // 4 소모임
+  form5: "https://forms.gle/96by38EJAsm1AVpY8",   // 5 교육 지원
+  form6: "https://forms.gle/pFYu1RYsrCPxSCuw6",   // 6 탈퇴
   form7: "",   // 공란
   form8: ""    // 공란
 };
@@ -164,7 +164,7 @@ function toast(msg) {
 document.querySelectorAll('a.card').forEach(function (a) {
   var key = a.dataset.key;
   var url = (FORM_LINKS[key] || "").trim();
-  var placeholder = ['form6', 'form7', 'form8'].indexOf(key) >= 0;
+  var placeholder = ['form7', 'form8'].indexOf(key) >= 0;
   if (url) {
     a.href = url;
     a.target = '_blank';
