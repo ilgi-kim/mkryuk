@@ -61,6 +61,13 @@
   @media (min-width:480px){
     .hero h1{font-size:29px;}
   }
+  /* 🎵 배경음악 버튼 */
+  #bgm-btn{position:fixed; right:14px; bottom:calc(18px + env(safe-area-inset-bottom)); z-index:60;
+    width:48px; height:48px; border-radius:50%; border:0; background:rgba(15,45,82,.92); color:#fff;
+    font-size:20px; line-height:1; box-shadow:0 4px 14px rgba(15,45,82,.35); cursor:pointer;
+    display:flex; align-items:center; justify-content:center; transition:transform .12s ease, opacity .15s ease;}
+  #bgm-btn:active{transform:scale(.93);}
+  #bgm-btn.paused{opacity:.72; background:rgba(24,34,47,.82);}
 </style>
 </head>
 <body>
@@ -83,56 +90,62 @@
       <span class="chev">›</span>
     </a>
 
-    <a class="card" href="#form2" data-key="form2">
+    <a class="card" href="org.html">
       <span class="num">2</span>
+      <span class="txt"><span class="label">조직도</span><span class="desc">민경력회 조직도 · 임원 · 업무 담당</span></span>
+      <span class="chev">›</span>
+    </a>
+
+    <a class="card" href="#form2" data-key="form2">
+      <span class="num">3</span>
       <span class="txt"><span class="label">민경력회 가입시 혜택</span><span class="desc">가입 혜택 1분 요약 영상</span></span>
       <span class="chev">›</span>
     </a>
 
     <a class="card" href="#form3" data-key="form3">
-      <span class="num">3</span>
+      <span class="num">4</span>
       <span class="txt"><span class="label">가입 신청서</span><span class="desc">회원 가입 신청</span></span>
       <span class="chev">›</span>
     </a>
 
     <a class="card" href="#form4" data-key="form4">
-      <span class="num">4</span>
+      <span class="num">5</span>
       <span class="txt"><span class="label">경조사</span><span class="desc">경조사 지원 신청</span></span>
       <span class="chev">›</span>
     </a>
 
     <a class="card" href="#form5" data-key="form5">
-      <span class="num">5</span>
+      <span class="num">6</span>
       <span class="txt"><span class="label">소모임</span><span class="desc">소모임 지원 신청</span></span>
       <span class="chev">›</span>
     </a>
 
     <a class="card" href="#form6" data-key="form6">
-      <span class="num">6</span>
+      <span class="num">7</span>
       <span class="txt"><span class="label">교육 지원</span><span class="desc">교육 · 자격 지원 신청</span></span>
       <span class="chev">›</span>
     </a>
 
     <a class="card" href="#form7" data-key="form7">
-      <span class="num">7</span>
+      <span class="num">8</span>
       <span class="txt"><span class="label">기념품 신청</span><span class="desc">기장 승격 · 부기장 임명 · 전환 기념품</span></span>
       <span class="chev">›</span>
     </a>
 
     <a class="card" href="#form8" data-key="form8">
-      <span class="num">8</span>
+      <span class="num">9</span>
       <span class="txt"><span class="label">건의사항</span><span class="desc">회 운영에 바라는 점 · 건의</span></span>
       <span class="chev">›</span>
     </a>
 
     <a class="card" href="#form9" data-key="form9">
-      <span class="num">9</span>
+      <span class="num">10</span>
       <span class="txt"><span class="label">유튜브 · 행사 영상</span><span class="desc">민경력회 유튜브 채널</span></span>
       <span class="chev">›</span>
     </a>
 
     <a class="card" href="#form10" data-key="form10">
-      <span class="num">10</span>
+      <span class="num">11</span>
       <span class="txt"><span class="label">탈퇴 신청서</span><span class="desc">회원 탈퇴 신청</span></span>
       <span class="chev">›</span>
     </a>
@@ -146,6 +159,8 @@
   </footer>
 </main>
 <div id="toast" role="status" aria-live="polite"></div>
+<audio id="bgm" src="bgm.mp3" loop preload="auto"></audio>
+<button id="bgm-btn" type="button" aria-label="배경음악 켜기/끄기" title="배경음악">🔇</button>
 
 <script>
 /* ────────────────────────────────────────────────
@@ -177,6 +192,7 @@ function toast(msg) {
 
 document.querySelectorAll('a.card').forEach(function (a) {
   var key = a.dataset.key;
+  if (!key) return;
   var url = (FORM_LINKS[key] || "").trim();
   var placeholder = [].indexOf(key) >= 0;
   if (url) {
@@ -195,6 +211,39 @@ document.querySelectorAll('a.card').forEach(function (a) {
     });
   }
 });
+/* 🎵 배경음악: 들어오면 자동 재생 시도, 막히면 첫 터치/클릭에 재생. 버튼으로 켜기/끄기 */
+(function(){
+  var a = document.getElementById('bgm'), b = document.getElementById('bgm-btn');
+  if(!a || !b) return;
+  var KEY = 'mk_music_off';
+  a.volume = 0.55;
+  function ui(){
+    b.textContent = a.paused ? '🔇' : '🎵';
+    b.classList.toggle('paused', a.paused);
+    b.setAttribute('aria-label', a.paused ? '배경음악 켜기' : '배경음악 끄기');
+  }
+  function start(){
+    var p = a.play();
+    if(p && p.catch) p.catch(function(){ ui(); });
+  }
+  b.addEventListener('click', function(){
+    if(a.paused){ try{ localStorage.removeItem(KEY); }catch(e){} start(); }
+    else { a.pause(); try{ localStorage.setItem(KEY, '1'); }catch(e){} ui(); }
+  });
+  a.addEventListener('play', ui); a.addEventListener('pause', ui);
+  var off = false;
+  try{ off = localStorage.getItem(KEY) === '1'; }catch(e){}
+  if(!off){
+    start();
+    function kick(){
+      if(a.paused){ try{ if(localStorage.getItem(KEY)==='1') return; }catch(e){} start(); }
+    }
+    window.addEventListener('touchend', kick, {once:true, passive:true});
+    window.addEventListener('click', kick, {once:true});
+    window.addEventListener('keydown', kick, {once:true});
+  }
+  ui();
+})();
 </script>
 </body>
 </html>
