@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f2d52">
+<title>조직도 · 민경력회</title>
+<style>
+  :root{--navy:#0f2d52;--navy-2:#1b4374;--ink:#18222f;--muted:#6b7787;--line:#e4e9f0;--bg:#f4f6fa;--card:#fff;--accent:#0b6bcb;}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;}
+  body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.45;-webkit-text-size-adjust:100%;}
+  header.hero{background:linear-gradient(160deg,var(--navy),var(--navy-2));color:#fff;padding:26px 18px 22px;}
+  .inner{max-width:860px;margin:0 auto;}
+  .eyebrow{font-size:12.5px;letter-spacing:.14em;opacity:.75;font-weight:600;}
+  h1{margin:6px 0 2px;font-size:24px;font-weight:800;letter-spacing:-.02em;}
+  .sub{font-size:13.5px;opacity:.85;}
+  main{max-width:860px;margin:0 auto;padding:18px 14px calc(30px + env(safe-area-inset-bottom));}
+  .sheet{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px;box-shadow:0 1px 2px rgba(16,24,40,.04);}
+  .sheet img{display:block;width:100%;height:auto;border-radius:11px;}
+  .hint{margin:10px 4px 0;font-size:13px;color:var(--muted);}
+  .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;}
+  a.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:0 18px;border-radius:14px;background:#fff;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:700;font-size:14.5px;}
+  a.btn.primary{background:var(--navy);border-color:var(--navy);color:#fff;}
+  a.btn:active{transform:scale(.985);}
+  footer{margin-top:18px;text-align:center;color:var(--muted);font-size:12.5px;line-height:1.8;}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="inner">
+    <div class="eyebrow">대한항공 조종사 민경력회</div>
+    <h1>조직도</h1>
+    <div class="sub">임원진 · 운영진 및 업무별 담당</div>
+  </div>
+</header>
+<main>
+  <div class="sheet">
+    <img id="org" src="org.jpg" alt="대한항공 조종사 민경력회 조직도">
+  </div>
+  <p class="hint">🔍 확대해서 보려면 그림을 탭하세요 (크게 열림 · 손가락으로 확대/이동).</p>
+  <div class="btns">
+    <a class="btn primary" href="org.jpg" target="_blank" rel="noopener">🔍 크게 보기</a>
+    <a class="btn" href="./">← 메뉴로 돌아가기</a>
+  </div>
+  <footer>
+    대한항공 조종사 민경력회 · ORGANIZATION CHART
+  </footer>
+</main>
+<script>
+  document.getElementById('org').addEventListener('click', function () {
+    window.open('org.jpg', '_blank');
+  });
+</script>
+</body>
+</html>
